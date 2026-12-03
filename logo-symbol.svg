@@ -1,0 +1,27 @@
+﻿<svg viewBox="0 0 285 331" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HALVEN">
+  <defs>
+    <linearGradient id="halven-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7a5a24"/>
+      <stop offset="22%" stop-color="#f8e3a3"/>
+      <stop offset="45%" stop-color="#c8a04c"/>
+      <stop offset="65%" stop-color="#f8e3a3"/>
+      <stop offset="85%" stop-color="#b6883c"/>
+      <stop offset="100%" stop-color="#7a5a24"/>
+    </linearGradient>
+    <linearGradient id="halven-silver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6c7378"/>
+      <stop offset="22%" stop-color="#fbfcfc"/>
+      <stop offset="45%" stop-color="#aeb3b7"/>
+      <stop offset="65%" stop-color="#fbfcfc"/>
+      <stop offset="85%" stop-color="#8b9195"/>
+      <stop offset="100%" stop-color="#6c7378"/>
+    </linearGradient>
+  </defs>
+  <!-- Original artwork offset by -561,-137 so viewBox starts at 0,0 -->
+  <g transform="translate(-561 -137)">
+    <polygon points="662,157 581,212 582,369 732,261 732,238 601,329 601,221 640,194 643,286 662,273" fill="url(#halven-gold)"/>
+    <polygon points="825,234 675,341 676,364 806,274 806,383 768,410 764,316 745,330 745,448 826,392" fill="url(#halven-gold)"/>
+    <polygon points="745,157 746,275 764,262 765,194 805,219 806,231 825,218 825,210" fill="url(#halven-silver)"/>
+    <polygon points="661,327 643,340 642,410 604,386 601,371 582,384 582,393 662,448" fill="url(#halven-silver)"/>
+  </g>
+</svg>
