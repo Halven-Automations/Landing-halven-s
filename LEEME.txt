@@ -1,0 +1,40 @@
+﻿# HALVEN — Landing lista para subir
+
+Esta carpeta ya viene compilada. Solo súbela a Cloudflare con tu dominio.
+No hace falta instalar Node ni correr comandos.
+
+## Opción A — Cloudflare Pages (recomendada, con GitHub)
+
+1. Crea un repositorio nuevo en GitHub (puede ser privado).
+2. Sube TODO el contenido de este ZIP a la raíz del repo
+   (debe quedar `index.html` en la raíz, no dentro de otra carpeta).
+3. En Cloudflare → Workers & Pages → Create → Pages → Connect to Git.
+4. Elige ese repositorio.
+5. Configuración del build:
+   - Framework preset: None
+   - Build command: (déjalo vacío)
+   - Build output directory: /
+   (o déjalo vacío / `.` según te muestre Cloudflare)
+6. Deploy.
+7. En Custom domains, agrega tu dominio de Cloudflare y sigue los pasos.
+   Si el dominio ya está en Cloudflare, normalmente solo confirmas.
+
+## Opción B — Subida directa (sin GitHub)
+
+1. En Cloudflare → Workers & Pages → Create → Pages → Upload assets.
+2. Sube esta carpeta completa (o el ZIP si te lo permite).
+3. Luego conecta tu dominio en Custom domains.
+
+## Páginas incluidas
+
+- `/` — Inicio
+- `/aviso-de-privacidad/` — Aviso de privacidad
+- `/404.html` — Página no encontrada
+
+## Nota
+
+Si al abrir el sitio ves rutas raras o estilos rotos, casi siempre es porque
+los archivos quedaron dentro de una subcarpeta. Descomprime y sube el
+contenido interno, no la carpeta contenedora.
+
+Cualquier duda me escribes.
