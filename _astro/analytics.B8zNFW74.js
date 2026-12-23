@@ -1,0 +1,1 @@
+function e(){try{let e=new URLSearchParams(window.location.search),t={};[`utm_source`,`utm_medium`,`utm_campaign`,`utm_content`,`utm_term`].forEach(n=>{let r=e.get(n);r&&(t[n]=r)}),Object.keys(t).length&&sessionStorage.setItem(`halven_utm`,JSON.stringify(t))}catch{}}function t(e,t={}){}function n(){e()}export{t as n,n as t};
